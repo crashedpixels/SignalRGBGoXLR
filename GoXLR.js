@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 crashedpixels
+//
 // SignalRGB plugin for the TC-Helicon GoXLR and GoXLR Mini.
 // Sends colours to the GoXLR Utility daemon's local HTTP API; it never touches USB itself.
 // https://github.com/GoXLR-on-Linux/goxlr-utility

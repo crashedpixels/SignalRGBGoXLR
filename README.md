@@ -51,3 +51,7 @@ Needs Node 22 or newer.
 ```bash
 npm test
 ```
+
+## License
+
+Copyright (C) 2026 crashedpixels. Licensed under the [GNU GPL v3](LICENSE).
