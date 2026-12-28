@@ -1,0 +1,8 @@
+{
+  "name": "signalrgb-goxlr",
+  "version": "0.2.0",
+  "private": true,
+  "description": "SignalRGB plugin for the TC-Helicon GoXLR and GoXLR Mini, via GoXLR Utility",
+  "type": "module",
+  "scripts": { "test": "node --test" }
+}
